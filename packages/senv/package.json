@@ -1,0 +1,39 @@
+{
+  "name": "@lavelle/senv",
+  "version": "0.1.0",
+  "description": "Use secrets from .env files in commands without ever printing them",
+  "type": "module",
+  "bin": {
+    "senv": "./dist/senv.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "Giles Lavelle (https://github.com/lavelle)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lavelle/tools.git",
+    "directory": "packages/senv"
+  },
+  "homepage": "https://github.com/lavelle/tools/tree/main/packages/senv#readme",
+  "bugs": {
+    "url": "https://github.com/lavelle/tools/issues"
+  },
+  "keywords": [],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc -p tsconfig.json",
+    "prepublishOnly": "pnpm run build"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "clipboardy": "^5.3.2",
+    "dotenv": "^17.4.2",
+    "yargs": "^17.7.3"
+  }
+}
