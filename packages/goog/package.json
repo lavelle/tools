@@ -1,0 +1,41 @@
+{
+  "name": "@lavelle/goog",
+  "version": "0.1.0",
+  "description": "Gmail, Google Calendar and Google Contacts from the command line",
+  "type": "module",
+  "bin": {
+    "goog": "./dist/goog.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "Giles Lavelle (https://github.com/lavelle)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lavelle/tools.git",
+    "directory": "packages/goog"
+  },
+  "homepage": "https://github.com/lavelle/tools/tree/main/packages/goog#readme",
+  "bugs": {
+    "url": "https://github.com/lavelle/tools/issues"
+  },
+  "keywords": [],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc -p tsconfig.json",
+    "prepublishOnly": "pnpm run build"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "cheerio": "^1.2.0",
+    "google-auth-library": "10.5.0",
+    "googleapis": "^171.4.0",
+    "open": "^10.2.0",
+    "yargs": "^17.7.3"
+  }
+}
