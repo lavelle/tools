@@ -1,0 +1,50 @@
+{
+  "name": "@lavelle/lint-agent",
+  "version": "0.0.8",
+  "description": "Lint .claude/skills/ for correct filenames and valid frontmatter",
+  "type": "module",
+  "bin": {
+    "lint-agent": "./dist/index.js"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/lint.js",
+      "types": "./dist/lint.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "claude",
+    "skills",
+    "lint",
+    "agent"
+  ],
+  "author": "Giles Lavelle <giles.lavelle@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lavelle/tools.git",
+    "directory": "packages/lint-agent"
+  },
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "yaml": "^2.7.1",
+    "yargs": "^17.7.2",
+    "zod": "^4.1.13"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc -p tsconfig.json",
+    "prepublishOnly": "pnpm run build"
+  },
+  "homepage": "https://github.com/lavelle/tools/tree/main/packages/lint-agent#readme",
+  "bugs": {
+    "url": "https://github.com/lavelle/tools/issues"
+  }
+}
