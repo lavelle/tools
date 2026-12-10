@@ -1,0 +1,7 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "paths": { "@lavelle/portly": ["./src/config.ts"] }
+  },
+  "include": ["index.ts", "src/**/*.ts", "examples/**/*.ts"]
+}
