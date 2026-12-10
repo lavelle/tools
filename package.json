@@ -1,0 +1,36 @@
+{
+  "name": "lavelle-tools",
+  "private": true,
+  "type": "module",
+  "description": "CLI tools and coding agent guards by Giles Lavelle",
+  "license": "MIT",
+  "packageManager": "pnpm@12.6.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "pnpm -r --filter './packages/*' build",
+    "typecheck": "pnpm -r --filter './packages/*' typecheck",
+    "test": "vitest run",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check-private": "scripts/check-private.sh",
+    "verify": "pnpm typecheck && pnpm lint && pnpm test && pnpm build",
+    "changeset": "changeset",
+    "release": "pnpm build && changeset publish"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.31.1",
+    "@eslint/js": "^9.39.5",
+    "@types/node": "^24.19.4",
+    "@types/yargs": "^17.0.35",
+    "eslint": "^9.39.5",
+    "prettier": "^3.10.2",
+    "tsup": "^8.5.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.75.0",
+    "vitest": "^4.1.12"
+  }
+}
