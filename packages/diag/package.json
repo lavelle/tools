@@ -1,0 +1,17 @@
+{
+  "name": "@lavelle/diag",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Internal: run history for diagnostic tools (diaglog) and the health check runner. Bundled into the packages that use it.",
+  "type": "module",
+  "exports": {
+    "./diaglog": "./src/diaglog/index.ts",
+    "./healthcheck": "./src/healthcheck/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2"
+  }
+}
