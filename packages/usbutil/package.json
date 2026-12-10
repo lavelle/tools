@@ -1,0 +1,58 @@
+{
+  "name": "@lavelle/usbutil",
+  "version": "0.1.0",
+  "description": "Fix macOS USB devices that are plugged in but not showing up, by power-cycling their hub port, with no replugging",
+  "type": "module",
+  "bin": {
+    "usbutil": "./dist/usbutil.js"
+  },
+  "files": [
+    "dist",
+    "examples",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "Giles Lavelle (https://github.com/lavelle)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lavelle/tools.git",
+    "directory": "packages/usbutil"
+  },
+  "homepage": "https://github.com/lavelle/tools/tree/main/packages/usbutil#readme",
+  "bugs": {
+    "url": "https://github.com/lavelle/tools/issues"
+  },
+  "keywords": [
+    "usb",
+    "macos",
+    "uhubctl",
+    "hub",
+    "audio-interface"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc -p tsconfig.json",
+    "prepublishOnly": "pnpm run build"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "cli-table3": "^0.6.5",
+    "jiti": "^2.7.0",
+    "yargs": "^17.7.3"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/types.d.ts",
+      "import": "./dist/types.js"
+    }
+  },
+  "os": [
+    "darwin"
+  ],
+  "devDependencies": {
+    "@lavelle/diag": "workspace:*"
+  }
+}
