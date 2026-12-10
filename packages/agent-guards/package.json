@@ -1,0 +1,92 @@
+{
+  "name": "@lavelle/agent-guards",
+  "version": "0.1.0",
+  "description": "Guards, notifications, a status line and MCP sync for Claude Code, opencode and pi",
+  "type": "module",
+  "bin": {
+    "agent-mcp": "./dist/agent-mcp.js",
+    "claude-statusline": "./claude/statusline/statusline.sh",
+    "streamclip": "./bin/streamclip"
+  },
+  "exports": {
+    "./statusline": "./src/statusline/index.ts",
+    "./pi/tool-guards": "./src/pi/tool-guards.ts",
+    "./pi/statusline": "./src/pi/statusline.ts",
+    "./pi/notification": "./src/pi/notification.ts"
+  },
+  "files": [
+    "dist",
+    "claude",
+    "src",
+    "bin",
+    "docs",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "Giles Lavelle (https://github.com/lavelle)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lavelle/tools.git",
+    "directory": "packages/agent-guards"
+  },
+  "homepage": "https://github.com/lavelle/tools/tree/main/packages/agent-guards#readme",
+  "bugs": {
+    "url": "https://github.com/lavelle/tools/issues"
+  },
+  "keywords": [
+    "claude-code",
+    "opencode",
+    "pi",
+    "coding-agent",
+    "hooks",
+    "guardrails",
+    "mcp",
+    "statusline"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc -p tsconfig.json",
+    "prepublishOnly": "pnpm run build"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "json5": "^2.2.3",
+    "yargs": "^17.7.3",
+    "zod": "^4.6.7"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-coding-agent": {
+      "optional": true
+    },
+    "@earendil-works/pi-tui": {
+      "optional": true
+    },
+    "@opencode/plugin": {
+      "optional": true
+    },
+    "@opentui/solid": {
+      "optional": true
+    },
+    "solid-js": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^1.8.0",
+    "@earendil-works/pi-tui": "^1.8.0",
+    "@opencode/plugin": "^2.4.6",
+    "@opentui/core": "^0.9.17",
+    "@opentui/solid": "^0.9.17",
+    "solid-js": "^2.0.5"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=1.5",
+    "@earendil-works/pi-tui": ">=1.5",
+    "@opencode/plugin": ">=2.3",
+    "@opentui/solid": ">=0.9",
+    "solid-js": ">=2"
+  }
+}

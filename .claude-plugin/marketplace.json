@@ -1,0 +1,42 @@
+{
+  "name": "lavelle-tools",
+  "owner": {
+    "name": "Giles Lavelle",
+    "url": "https://github.com/lavelle"
+  },
+  "metadata": {
+    "description": "Guards, notifications and command history for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "agent-guards",
+      "description": "Blocks the commands coding agents get wrong: killing processes, rm -rf, commands that hang on stdin, reading env files, pushing to protected branches, and sending your email address to third parties.",
+      "category": "security",
+      "source": "./packages/agent-guards/claude/agent-guards"
+    },
+    {
+      "name": "agent-notify",
+      "description": "Desktop notification when Claude finishes or needs input, with a sound only for long tasks and an optional ntfy push.",
+      "category": "productivity",
+      "source": "./packages/agent-guards/claude/agent-notify"
+    },
+    {
+      "name": "agent-history",
+      "description": "Appends every Bash command Claude runs to ~/.agent_history in zsh history format.",
+      "category": "productivity",
+      "source": "./packages/agent-guards/claude/agent-history"
+    },
+    {
+      "name": "deny-todo-write",
+      "description": "Stops the agent creating or editing a TODO.md. Reading one is allowed.",
+      "category": "productivity",
+      "source": "./packages/agent-guards/claude/deny-todo-write"
+    },
+    {
+      "name": "deny-pdf-read",
+      "description": "Stops the agent reading PDFs with the Read tool and points it at pdftotext instead.",
+      "category": "productivity",
+      "source": "./packages/agent-guards/claude/deny-pdf-read"
+    }
+  ]
+}

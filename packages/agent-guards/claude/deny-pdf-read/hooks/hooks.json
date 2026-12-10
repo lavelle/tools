@@ -1,0 +1,16 @@
+{
+  "description": "Blocks reading PDFs.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Read",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/deny-pdf-read.sh\""
+          }
+        ]
+      }
+    ]
+  }
+}

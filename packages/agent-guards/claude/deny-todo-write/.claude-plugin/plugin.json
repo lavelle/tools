@@ -1,0 +1,13 @@
+{
+  "name": "deny-todo-write",
+  "version": "0.1.0",
+  "description": "Stops the agent creating or editing a TODO.md, through the file tools or through Bash. Reading one is allowed.",
+  "author": {
+    "name": "Giles Lavelle",
+    "url": "https://github.com/lavelle"
+  },
+  "homepage": "https://github.com/lavelle/tools/tree/main/packages/agent-guards#deny-todo-write",
+  "repository": "https://github.com/lavelle/tools",
+  "license": "MIT",
+  "keywords": ["hooks", "guardrails"]
+}

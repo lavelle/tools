@@ -1,0 +1,13 @@
+{
+  "name": "agent-notify",
+  "version": "0.1.0",
+  "description": "Desktop notification when Claude finishes or needs input, with a sound only for tasks that ran long enough for you to look away. Optional ntfy push to a phone.",
+  "author": {
+    "name": "Giles Lavelle",
+    "url": "https://github.com/lavelle"
+  },
+  "homepage": "https://github.com/lavelle/tools/tree/main/packages/agent-guards#agent-notify",
+  "repository": "https://github.com/lavelle/tools",
+  "license": "MIT",
+  "keywords": ["hooks", "guardrails", "safety"]
+}

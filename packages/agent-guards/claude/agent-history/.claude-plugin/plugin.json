@@ -1,0 +1,13 @@
+{
+  "name": "agent-history",
+  "version": "0.1.0",
+  "description": "Appends every Bash command Claude runs to ~/.agent_history in zsh extended history format, so you can search what the agent ran.",
+  "author": {
+    "name": "Giles Lavelle",
+    "url": "https://github.com/lavelle"
+  },
+  "homepage": "https://github.com/lavelle/tools/tree/main/packages/agent-guards#agent-history",
+  "repository": "https://github.com/lavelle/tools",
+  "license": "MIT",
+  "keywords": ["hooks", "guardrails", "safety"]
+}

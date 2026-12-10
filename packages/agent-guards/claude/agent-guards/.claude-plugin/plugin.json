@@ -1,0 +1,13 @@
+{
+  "name": "agent-guards",
+  "version": "0.1.0",
+  "description": "Blocks the commands coding agents get wrong: killing processes, rm -rf, commands that hang on stdin, reading env files, pushing to protected branches, and sending your email address to third parties. Commands are parsed with shfmt, so wrappers, pipes and bash -c are caught and quoted text is not.",
+  "author": {
+    "name": "Giles Lavelle",
+    "url": "https://github.com/lavelle"
+  },
+  "homepage": "https://github.com/lavelle/tools/tree/main/packages/agent-guards#agent-guards",
+  "repository": "https://github.com/lavelle/tools",
+  "license": "MIT",
+  "keywords": ["hooks", "guardrails", "safety"]
+}

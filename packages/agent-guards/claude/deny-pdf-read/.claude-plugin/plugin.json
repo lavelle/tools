@@ -1,0 +1,13 @@
+{
+  "name": "deny-pdf-read",
+  "version": "0.1.0",
+  "description": "Stops the agent reading PDFs with the Read tool, which spends a large part of the context window, and points it at pdftotext instead.",
+  "author": {
+    "name": "Giles Lavelle",
+    "url": "https://github.com/lavelle"
+  },
+  "homepage": "https://github.com/lavelle/tools/tree/main/packages/agent-guards#deny-pdf-read",
+  "repository": "https://github.com/lavelle/tools",
+  "license": "MIT",
+  "keywords": ["hooks", "guardrails", "safety"]
+}

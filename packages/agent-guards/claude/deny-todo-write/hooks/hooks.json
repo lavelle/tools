@@ -1,0 +1,16 @@
+{
+  "description": "Blocks writing a TODO.md.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/deny-todo-write.sh\""
+          }
+        ]
+      }
+    ]
+  }
+}
