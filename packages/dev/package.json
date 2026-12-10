@@ -1,0 +1,37 @@
+{
+  "name": "@lavelle/dev",
+  "version": "0.1.0",
+  "description": "Open a tmux session per repo with a coding agent, a shell and an optional dev server, in a fixed layout",
+  "type": "module",
+  "bin": {
+    "dev": "./dist/dev.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "Giles Lavelle (https://github.com/lavelle)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lavelle/tools.git",
+    "directory": "packages/dev"
+  },
+  "homepage": "https://github.com/lavelle/tools/tree/main/packages/dev#readme",
+  "bugs": {
+    "url": "https://github.com/lavelle/tools/issues"
+  },
+  "keywords": [],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc -p tsconfig.json",
+    "prepublishOnly": "pnpm run build"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "yargs": "^17.7.3"
+  }
+}
