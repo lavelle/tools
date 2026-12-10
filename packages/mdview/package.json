@@ -1,0 +1,40 @@
+{
+  "name": "@lavelle/mdview",
+  "version": "0.1.0",
+  "description": "Render a markdown file or stdin as a styled page in the browser, with modes for pasting into Google Docs and for printing",
+  "type": "module",
+  "bin": {
+    "mdview": "./dist/mdview.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "Giles Lavelle (https://github.com/lavelle)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lavelle/tools.git",
+    "directory": "packages/mdview"
+  },
+  "homepage": "https://github.com/lavelle/tools/tree/main/packages/mdview#readme",
+  "bugs": {
+    "url": "https://github.com/lavelle/tools/issues"
+  },
+  "keywords": [],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc -p tsconfig.json",
+    "prepublishOnly": "pnpm run build"
+  },
+  "dependencies": {
+    "marked": "^17.0.6",
+    "preact": "^10.29.8",
+    "preact-render-to-string": "^6.8.3",
+    "yaml": "^2.9.1",
+    "yargs": "^17.7.3"
+  }
+}
