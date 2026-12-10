@@ -1,0 +1,45 @@
+# ~/.config/hass/hass.config.yaml (or the path in $HASS_CONFIG)
+# Only the server and a token are required, and HASS_SERVER and HASS_TOKEN
+# override them.
+
+server: http://homeassistant.local:8123
+# A long-lived access token: your HA profile, Security, Long-lived access tokens.
+# tokenFile keeps the secret out of this file; `token: ...` also works.
+tokenFile: ~/.config/hass/token
+
+# For `hass ha ...` (the Supervisor CLI) and for `hass restart`'s check that
+# every integration is saved to disk. Needs the SSH add-on.
+ssh:
+  host: root@homeassistant.local
+  port: 22
+
+# A local copy of HA's config directory, if you keep one in git. The automation
+# coverage health check reads automations.yaml, scripts.yaml and scenes.yaml here.
+configDir: ~/code/home-assistant/config
+
+# Short names, so `hass lights kitchen on` and `hass sonos play living fip` work.
+# Without an alias, a name is tried as <domain>.<name> (kitchen -> light.kitchen).
+aliases:
+  lights:
+    living-room: light.living_room_2
+    kitchen: light.kitchen
+    porch: light.front_porch
+  lightGroups:
+    inside: [living-room, kitchen]
+    outside: [porch]
+  blinds:
+    office: cover.office_blind
+  speakers:
+    living: media_player.living_room
+
+# Tilt positions for blinds that ignore open_cover_tilt (default 50 and 100).
+blinds:
+  tiltOpen: 50
+  tiltClosed: 100
+
+sonos:
+  playlists:
+    focus: https://open.spotify.com/playlist/37i9dQZF1DWZeKCadgRdKQ
+  # Added to the built-in stations (fip, jazz24, classic-fm, radio-4, 6music).
+  radio:
+    jazz-fm: x-rincon-mp3radio://example.com/jazzfm.mp3
